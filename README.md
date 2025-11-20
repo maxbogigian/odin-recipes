@@ -1,0 +1,1 @@
+This project will be a demonstration of the HTML skills that I have learned so far on the odin project, and it will have images, links, text elements, and will be a recipe website.
