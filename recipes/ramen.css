@@ -1,0 +1,27 @@
+*{
+    text-align: center;
+    margin: 20px;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+}
+
+body {
+      background-color: darkslategrey;
+}
+
+button {
+    border: solid;
+    border-radius: 10px;
+    border-width: 2px;
+    font-size: 16px;
+    padding: 3px;
+    background: grey;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
