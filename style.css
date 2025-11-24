@@ -1,0 +1,32 @@
+body{
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: cadetblue;
+}
+.list{
+    text-align: center;
+    margin: 30px;
+    list-style-type: none;
+}
+
+button {
+
+border-radius: 10px;
+border: none;
+background: coral;
+color: black;
+font-size: large;
+box-shadow: 3px 3px 6px black;
+padding: 6px;
+transition: 0.5s ease;
+}
+
+button:hover {
+    box-shadow: 6px 6px 6px black;
+    transform: translateY(-5px);
+}
+
+.title {
+    text-align: center;
+    font-size: 38px;
+}
